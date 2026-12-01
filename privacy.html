@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>lotus.wav — Privacy Policy / 隐私政策</title>
+  <style>
+    :root {
+      --bg: #faf9f7;
+      --surface: #ffffff;
+      --text: #1c1c1e;
+      --muted: #6e6e73;
+      --border: rgba(28, 28, 30, 0.08);
+      --accent: #7a6b72;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111113;
+        --surface: #18181b;
+        --text: #f2f2f7;
+        --muted: #98989f;
+        --border: rgba(242, 242, 247, 0.1);
+        --accent: #b8a6ae;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 48px 20px 80px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    .brand {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .lang-nav {
+      display: flex;
+      gap: 14px;
+      font-size: 13px;
+    }
+
+    .lang-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .lang-nav a:hover {
+      color: var(--text);
+    }
+
+    section {
+      margin-bottom: 56px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 6px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+
+    h2 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 26px 0 8px;
+      color: var(--text);
+    }
+
+    p, ul {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 48px 0;
+    }
+
+    .note {
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 20px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">lotus.wav</div>
+      <nav class="lang-nav" aria-label="Language">
+        <a href="#zh">中文</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <section id="zh" lang="zh-Hans">
+      <h1>隐私政策</h1>
+      <p class="updated">更新日期：2026 年 12 月 1 日</p>
+
+      <p><strong>lotus.wav</strong>（Mac App Store 名称：lotus.wav - 桌面心流音乐播放器）是一款专注于本地桌面音乐陪伴与心流记录的 macOS 应用。我们不收集、不存储、也不出售你的任何个人数据。</p>
+
+      <h2>1. 我们不收集任何个人身份信息</h2>
+      <p>lotus.wav 无需注册或登录账号，不接入任何第三方统计、广告或用户行为追踪 SDK（<code>NSPrivacyTracking = false</code>）。我们不会向任何自有或第三方服务器上传你的听歌记录、心流统计或个人偏好。</p>
+
+      <h2>2. 本地存储的数据</h2>
+      <p>以下数据仅保存在你自己的 Mac 本地（应用沙盒容器与系统偏好设置中），随时可由你在应用内重置或随卸载一并清除：</p>
+      <ul>
+        <li>应用设置与外观偏好（如语言选择、浮窗尺寸、液态玻璃浓度）。</li>
+        <li>本地心流专注时长统计、本地心流歌单收藏，以及周报明信片的编辑草稿。</li>
+        <li>你主动选取用于周报背景的本地图片降采样缓存。</li>
+      </ul>
+
+      <h2>3. 系统权限说明</h2>
+      <ul>
+        <li><strong>自动化控制（Apple Events）</strong>：仅在你使用播放控制或曲目展示功能时，用于向本机已安装的 Apple Music 或 Spotify 读取当前播放曲目、进度及执行播放控制，不会读取无关应用数据。</li>
+        <li><strong>用户主动选择的文件访问</strong>：仅在你手动点击导入周报自定义底图或导出 PNG 海报时，读取或写入你明确选中的文件。</li>
+      </ul>
+
+      <h2>4. 网络请求</h2>
+      <p>当正在播放 Spotify 曲目时，应用仅会直接向 Spotify 公开的专辑封面地址发起只读 HTTPS 请求以加载封面图片；除此以外，应用不发起其他外部网络请求，也不传输任何用户标识信息。</p>
+
+      <h2>5. 联系我们</h2>
+      <p>如果你对本隐私政策有任何疑问，可通过以下方式联系开发者：<a href="mailto:lotus.wav@icloud.com">lotus.wav@icloud.com</a></p>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 1, 2026</p>
+
+      <p><strong>lotus.wav</strong> is a macOS desktop music companion and flow-state tracker. We do not collect, store, sell, or share any of your personal data.</p>
+
+      <h2>1. No Personal Data Collection or Tracking</h2>
+      <p>lotus.wav requires no account or sign-in and includes no third-party analytics, advertising, or tracking SDKs (<code>NSPrivacyTracking = false</code>). Your listening history, flow statistics, and preferences are never uploaded to any server.</p>
+
+      <h2>2. Data Stored Locally on Your Mac</h2>
+      <p>All app data stays strictly on your Mac inside the app sandbox and local preferences, and can be reset or removed by deleting the app:</p>
+      <ul>
+        <li>App preferences (language, window layout, and visual appearance settings).</li>
+        <li>Local flow-session statistics, local flow playlist favorites, and Weekly postcard drafts.</li>
+        <li>Downsampled local image caches created when you choose a custom postcard background.</li>
+      </ul>
+
+      <h2>3. System Permissions</h2>
+      <ul>
+        <li><strong>Automation (Apple Events)</strong>: Used solely to read current track metadata, playback progress, and perform playback controls with Apple Music or Spotify running on your Mac.</li>
+        <li><strong>User-Selected Files</strong>: Used only when you explicitly choose a custom background image or export a Weekly poster PNG.</li>
+      </ul>
+
+      <h2>4. Network Requests</h2>
+      <p>When playing a Spotify track, lotus.wav may fetch the album artwork directly over HTTPS from Spotify’s public artwork URL. No personal identifiers or usage telemetry are transmitted.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:lotus.wav@icloud.com">lotus.wav@icloud.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
